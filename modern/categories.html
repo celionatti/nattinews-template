@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Categories | NattiNews</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-theme="modern">
+    <nav class="navbar navbar-expand-lg sticky-top border-bottom py-3 bg-white">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">NATTINEWS</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav me-4">
+            <li class="nav-item">
+              <a
+                class="nav-link fw-bold text-uppercase small active"
+                href="categories.html"
+                >Categories</a
+              >
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link fw-bold text-uppercase small" href="about.html"
+                >About</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link fw-bold text-uppercase small"
+                href="contact.html"
+                >Contact</a
+              >
+            </li>
+          </ul>
+          <form class="d-flex search-form position-relative mt-3 mt-lg-0">
+            <input
+              class="form-control rounded-pill pe-5 bg-light border-0"
+              type="search"
+              placeholder="Search articles..."
+              aria-label="Search"
+            />
+            <button
+              class="btn position-absolute end-0 top-50 translate-middle-y text-secondary"
+              type="submit"
+              style="border: none; background: transparent"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-search"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"
+                />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container my-5 py-5">
+      <div class="row mb-5">
+        <div class="col-12 text-center">
+          <h1 class="display-4 fw-bold mb-3">Topic Directories</h1>
+          <p class="lead text-secondary">
+            Explore our curated collections of deep-dive reporting and analysis
+            by subject.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Category Card 1 -->
+        <div class="col-md-6 col-lg-4">
+          <a href="#" class="text-decoration-none">
+            <div
+              class="card border-0 rounded-4 overflow-hidden shadow-sm h-100 position-relative group-hover"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&q=80&w=800"
+                class="card-img-top w-100"
+                alt="World News"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="card-body p-4 bg-light text-center">
+                <h3 class="h4 fw-bold text-dark mb-2">Global Affairs</h3>
+                <p class="text-secondary small mb-0">94 In-Depth Articles</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <!-- Category Card 2 -->
+        <div class="col-md-6 col-lg-4">
+          <a href="#" class="text-decoration-none">
+            <div
+              class="card border-0 rounded-4 overflow-hidden shadow-sm h-100 position-relative group-hover"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+                class="card-img-top w-100"
+                alt="Technology"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="card-body p-4 bg-light text-center">
+                <h3 class="h4 fw-bold text-dark mb-2">Technology</h3>
+                <p class="text-secondary small mb-0">128 In-Depth Articles</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <!-- Category Card 3 -->
+        <div class="col-md-6 col-lg-4">
+          <a href="#" class="text-decoration-none">
+            <div
+              class="card border-0 rounded-4 overflow-hidden shadow-sm h-100 position-relative group-hover"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&q=80&w=800"
+                class="card-img-top w-100"
+                alt="Design"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="card-body p-4 bg-light text-center">
+                <h3 class="h4 fw-bold text-dark mb-2">Design & Architecture</h3>
+                <p class="text-secondary small mb-0">53 In-Depth Articles</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <!-- Category Card 4 -->
+        <div class="col-md-6 col-lg-4">
+          <a href="#" class="text-decoration-none">
+            <div
+              class="card border-0 rounded-4 overflow-hidden shadow-sm h-100 position-relative group-hover"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=800"
+                class="card-img-top w-100"
+                alt="Business"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="card-body p-4 bg-light text-center">
+                <h3 class="h4 fw-bold text-dark mb-2">Commerce</h3>
+                <p class="text-secondary small mb-0">87 In-Depth Articles</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <!-- Category Card 5 -->
+        <div class="col-md-6 col-lg-4">
+          <a href="#" class="text-decoration-none">
+            <div
+              class="card border-0 rounded-4 overflow-hidden shadow-sm h-100 position-relative group-hover"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&q=80&w=800"
+                class="card-img-top w-100"
+                alt="Culture"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="card-body p-4 bg-light text-center">
+                <h3 class="h4 fw-bold text-dark mb-2">Culture & Society</h3>
+                <p class="text-secondary small mb-0">112 In-Depth Articles</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <!-- Category Card 6 -->
+        <div class="col-md-6 col-lg-4">
+          <a href="#" class="text-decoration-none">
+            <div
+              class="card border-0 rounded-4 overflow-hidden shadow-sm h-100 position-relative group-hover"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1543286386-2e659306cd6c?auto=format&fit=crop&q=80&w=800"
+                class="card-img-top w-100"
+                alt="Science"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="card-body p-4 bg-light text-center">
+                <h3 class="h4 fw-bold text-dark mb-2">Science Research</h3>
+                <p class="text-secondary small mb-0">65 In-Depth Articles</p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="container py-5 mt-5 border-top">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <p class="small text-secondary mb-0">
+            &copy; 2026 NattiNews. All rights reserved.
+          </p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <ul class="list-inline mb-0">
+            <li class="list-inline-item mx-2">
+              <a
+                href="terms.html"
+                class="text-secondary text-decoration-none small"
+                >Terms</a
+              >
+            </li>
+            <li class="list-inline-item mx-2">
+              <a
+                href="terms.html"
+                class="text-secondary text-decoration-none small"
+                >Privacy</a
+              >
+            </li>
+            <li class="list-inline-item mx-2">
+              <a
+                href="contact.html"
+                class="text-secondary text-decoration-none small"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+      .group-hover {
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+      .group-hover:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+      }
+      .group-hover img {
+        filter: grayscale(100%);
+        transition: filter 0.3s ease;
+      }
+      .group-hover:hover img {
+        filter: grayscale(0%);
+      }
+    </style>
+  </body>
+</html>
